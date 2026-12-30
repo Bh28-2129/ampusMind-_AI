@@ -1,0 +1,31 @@
+# CampusMind AI - On-Device RAG Assistant Requirements
+# Tested with Python 3.12 on Windows
+
+# Document Processing
+PyMuPDF>=1.24.0
+
+# Embeddings & Vector Search (Local Only)
+sentence-transformers>=3.0.0
+faiss-cpu>=1.8.0
+numpy>=1.26.0,<3.0.0
+
+# Local LLM Client (Ollama HTTP API on localhost)
+requests>=2.31.0
+
+# Frontend UI
+streamlit>=1.36.0
+
+# Data Science & Visualization
+pandas>=2.2.0
+scikit-learn>=1.5.0
+matplotlib>=3.9.0
+plotly>=5.22.0
+
+# Evaluation, Metrics & Reporting
+psutil>=6.0.0
+openpyxl>=3.1.5
+reportlab>=4.2.0
+pillow>=10.3.0
+
+# Testing
+pytest>=8.2.0
